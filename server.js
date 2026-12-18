@@ -23,8 +23,10 @@ dns.setServers(['8.8.8.8', '1.1.1.1']);
 // GENERAL MIDDLEWARE
 
 app.use(cors({
-    origin: 'http://localhost:3000',
-    credentials: true
+    origin: 'https://projfrontend-q3mq.onrender.com',
+    credentials: true,
+    methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
+    allowedHeaders: ['Content-Type', 'Authorization']
 }));
 
 app.use(express.json());
